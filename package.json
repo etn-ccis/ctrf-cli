@@ -2,12 +2,19 @@
   "name": "ctrf",
   "version": "0.0.12",
   "description": "",
+  "type": "module",
   "main": "dist/index.js",
   "bin": {
     "ctrf": "dist/cli.js"
   },
+  "engines": {
+    "node": ">=20.19.0"
+  },
   "scripts": {
-    "build": "tsc"
+    "build": "tsc",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage"
   },
   "files": [
     "dist/",
@@ -21,13 +28,18 @@
   "author": "Matthew Thomas",
   "license": "MIT",
   "dependencies": {
-    "glob": "^11.0.1",
-    "typescript": "^5.4.5",
-    "yargs": "^17.7.2"
+    "glob": "^11.0.3",
+    "typescript": "^5.8.3",
+    "yargs": "^18.0.0"
   },
   "devDependencies": {
+    "@types/jest": "^30.0.0",
     "@types/node": "^20.12.7",
     "@types/yargs": "^17.0.32",
-    "typescript": "^5.4.5"
+    "jest": "^30.0.4",
+    "jest-ctrf-json-reporter": "^0.0.9",
+    "jest-environment-node": "^30.0.4",
+    "ts-jest": "^29.4.0",
+    "typescript": "^5.8.3"
   }
 }

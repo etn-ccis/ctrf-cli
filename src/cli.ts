@@ -2,8 +2,8 @@
 
 import yargs from 'yargs/yargs';
 import { hideBin } from 'yargs/helpers';
-import { mergeReports } from './merge';
-import { identifyFlakyTests } from './flaky';
+import { mergeReports } from './merge.js';
+import { identifyFlakyTests } from './flaky.js';
 
 const argv = yargs(hideBin(process.argv))
   .command(

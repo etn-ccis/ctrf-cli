@@ -1,0 +1,517 @@
+{
+  "results": {
+    "tool": {
+      "name": "jest"
+    },
+    "summary": {
+      "tests": 45,
+      "passed": 45,
+      "failed": 0,
+      "pending": 0,
+      "skipped": 0,
+      "other": 0,
+      "start": 1752311524615,
+      "stop": 1752311527257
+    },
+    "tests": [
+      {
+        "name": "read-reports readSingleReport should read and parse a valid CTRF report file",
+        "duration": 4,
+        "status": "passed",
+        "rawStatus": "passed",
+        "type": "unit",
+        "filePath": "/Users/matthew/projects/personal/ctrf/ctrf-cli/src/__tests__/read-reports.test.ts",
+        "retries": 0,
+        "flaky": false,
+        "suite": "read-reports.test.ts > read-reports > readSingleReport"
+      },
+      {
+        "name": "read-reports readSingleReport should throw error when file does not exist",
+        "duration": 11,
+        "status": "passed",
+        "rawStatus": "passed",
+        "type": "unit",
+        "filePath": "/Users/matthew/projects/personal/ctrf/ctrf-cli/src/__tests__/read-reports.test.ts",
+        "retries": 0,
+        "flaky": false,
+        "suite": "read-reports.test.ts > read-reports > readSingleReport"
+      },
+      {
+        "name": "read-reports readSingleReport should throw error when file is not valid JSON",
+        "duration": 0,
+        "status": "passed",
+        "rawStatus": "passed",
+        "type": "unit",
+        "filePath": "/Users/matthew/projects/personal/ctrf/ctrf-cli/src/__tests__/read-reports.test.ts",
+        "retries": 0,
+        "flaky": false,
+        "suite": "read-reports.test.ts > read-reports > readSingleReport"
+      },
+      {
+        "name": "read-reports readSingleReport should throw error when file is not a valid CTRF report",
+        "duration": 1,
+        "status": "passed",
+        "rawStatus": "passed",
+        "type": "unit",
+        "filePath": "/Users/matthew/projects/personal/ctrf/ctrf-cli/src/__tests__/read-reports.test.ts",
+        "retries": 0,
+        "flaky": false,
+        "suite": "read-reports.test.ts > read-reports > readSingleReport"
+      },
+      {
+        "name": "read-reports readReportsFromDirectory should read valid CTRF reports from directory",
+        "duration": 1,
+        "status": "passed",
+        "rawStatus": "passed",
+        "type": "unit",
+        "filePath": "/Users/matthew/projects/personal/ctrf/ctrf-cli/src/__tests__/read-reports.test.ts",
+        "retries": 0,
+        "flaky": false,
+        "suite": "read-reports.test.ts > read-reports > readReportsFromDirectory"
+      },
+      {
+        "name": "read-reports readReportsFromDirectory should throw error when directory does not exist",
+        "duration": 0,
+        "status": "passed",
+        "rawStatus": "passed",
+        "type": "unit",
+        "filePath": "/Users/matthew/projects/personal/ctrf/ctrf-cli/src/__tests__/read-reports.test.ts",
+        "retries": 0,
+        "flaky": false,
+        "suite": "read-reports.test.ts > read-reports > readReportsFromDirectory"
+      },
+      {
+        "name": "read-reports readReportsFromDirectory should throw error when no valid CTRF reports are found",
+        "duration": 1,
+        "status": "passed",
+        "rawStatus": "passed",
+        "type": "unit",
+        "filePath": "/Users/matthew/projects/personal/ctrf/ctrf-cli/src/__tests__/read-reports.test.ts",
+        "retries": 0,
+        "flaky": false,
+        "suite": "read-reports.test.ts > read-reports > readReportsFromDirectory"
+      },
+      {
+        "name": "read-reports readReportsFromDirectory should skip invalid files and warn about them",
+        "duration": 0,
+        "status": "passed",
+        "rawStatus": "passed",
+        "type": "unit",
+        "filePath": "/Users/matthew/projects/personal/ctrf/ctrf-cli/src/__tests__/read-reports.test.ts",
+        "retries": 0,
+        "flaky": false,
+        "suite": "read-reports.test.ts > read-reports > readReportsFromDirectory"
+      },
+      {
+        "name": "read-reports readReportsFromGlobPattern should read valid CTRF reports from glob pattern",
+        "duration": 1,
+        "status": "passed",
+        "rawStatus": "passed",
+        "type": "unit",
+        "filePath": "/Users/matthew/projects/personal/ctrf/ctrf-cli/src/__tests__/read-reports.test.ts",
+        "retries": 0,
+        "flaky": false,
+        "suite": "read-reports.test.ts > read-reports > readReportsFromGlobPattern"
+      },
+      {
+        "name": "read-reports readReportsFromGlobPattern should throw error when no files match the pattern",
+        "duration": 0,
+        "status": "passed",
+        "rawStatus": "passed",
+        "type": "unit",
+        "filePath": "/Users/matthew/projects/personal/ctrf/ctrf-cli/src/__tests__/read-reports.test.ts",
+        "retries": 0,
+        "flaky": false,
+        "suite": "read-reports.test.ts > read-reports > readReportsFromGlobPattern"
+      },
+      {
+        "name": "read-reports readReportsFromGlobPattern should throw error when no valid CTRF reports are found",
+        "duration": 1,
+        "status": "passed",
+        "rawStatus": "passed",
+        "type": "unit",
+        "filePath": "/Users/matthew/projects/personal/ctrf/ctrf-cli/src/__tests__/read-reports.test.ts",
+        "retries": 0,
+        "flaky": false,
+        "suite": "read-reports.test.ts > read-reports > readReportsFromGlobPattern"
+      },
+      {
+        "name": "Flaky test examples should identify a test that passed after retries as flaky",
+        "duration": 3,
+        "status": "passed",
+        "rawStatus": "passed",
+        "type": "unit",
+        "filePath": "/Users/matthew/projects/personal/ctrf/ctrf-cli/src/__tests__/example-flaky.test.ts",
+        "retries": 0,
+        "flaky": false,
+        "suite": "example-flaky.test.ts > Flaky test examples"
+      },
+      {
+        "name": "Flaky test examples should not identify a test that failed after retries as flaky",
+        "duration": 0,
+        "status": "passed",
+        "rawStatus": "passed",
+        "type": "unit",
+        "filePath": "/Users/matthew/projects/personal/ctrf/ctrf-cli/src/__tests__/example-flaky.test.ts",
+        "retries": 0,
+        "flaky": false,
+        "suite": "example-flaky.test.ts > Flaky test examples"
+      },
+      {
+        "name": "Flaky test examples should not identify a test that passed without retries as flaky",
+        "duration": 0,
+        "status": "passed",
+        "rawStatus": "passed",
+        "type": "unit",
+        "filePath": "/Users/matthew/projects/personal/ctrf/ctrf-cli/src/__tests__/example-flaky.test.ts",
+        "retries": 0,
+        "flaky": false,
+        "suite": "example-flaky.test.ts > Flaky test examples"
+      },
+      {
+        "name": "Flaky test examples should identify an explicitly marked flaky test",
+        "duration": 0,
+        "status": "passed",
+        "rawStatus": "passed",
+        "type": "unit",
+        "filePath": "/Users/matthew/projects/personal/ctrf/ctrf-cli/src/__tests__/example-flaky.test.ts",
+        "retries": 0,
+        "flaky": false,
+        "suite": "example-flaky.test.ts > Flaky test examples"
+      },
+      {
+        "name": "run-insights utility functions isTestFlaky should return true for explicitly flaky tests",
+        "duration": 2,
+        "status": "passed",
+        "rawStatus": "passed",
+        "type": "unit",
+        "filePath": "/Users/matthew/projects/personal/ctrf/ctrf-cli/src/__tests__/run-insights.test.ts",
+        "retries": 0,
+        "flaky": false,
+        "suite": "run-insights.test.ts > run-insights utility functions > isTestFlaky"
+      },
+      {
+        "name": "run-insights utility functions isTestFlaky should return true for passed tests with retries",
+        "duration": 1,
+        "status": "passed",
+        "rawStatus": "passed",
+        "type": "unit",
+        "filePath": "/Users/matthew/projects/personal/ctrf/ctrf-cli/src/__tests__/run-insights.test.ts",
+        "retries": 0,
+        "flaky": false,
+        "suite": "run-insights.test.ts > run-insights utility functions > isTestFlaky"
+      },
+      {
+        "name": "run-insights utility functions isTestFlaky should return false for failed tests with retries",
+        "duration": 0,
+        "status": "passed",
+        "rawStatus": "passed",
+        "type": "unit",
+        "filePath": "/Users/matthew/projects/personal/ctrf/ctrf-cli/src/__tests__/run-insights.test.ts",
+        "retries": 0,
+        "flaky": false,
+        "suite": "run-insights.test.ts > run-insights utility functions > isTestFlaky"
+      },
+      {
+        "name": "run-insights utility functions isTestFlaky should return false for passed tests without retries",
+        "duration": 0,
+        "status": "passed",
+        "rawStatus": "passed",
+        "type": "unit",
+        "filePath": "/Users/matthew/projects/personal/ctrf/ctrf-cli/src/__tests__/run-insights.test.ts",
+        "retries": 0,
+        "flaky": false,
+        "suite": "run-insights.test.ts > run-insights utility functions > isTestFlaky"
+      },
+      {
+        "name": "run-insights utility functions isTestFlaky should return false for passed tests without retries property",
+        "duration": 0,
+        "status": "passed",
+        "rawStatus": "passed",
+        "type": "unit",
+        "filePath": "/Users/matthew/projects/personal/ctrf/ctrf-cli/src/__tests__/run-insights.test.ts",
+        "retries": 0,
+        "flaky": false,
+        "suite": "run-insights.test.ts > run-insights utility functions > isTestFlaky"
+      },
+      {
+        "name": "run-insights utility functions formatAsPercentage should format ratio as percentage with default 2 decimals",
+        "duration": 1,
+        "status": "passed",
+        "rawStatus": "passed",
+        "type": "unit",
+        "filePath": "/Users/matthew/projects/personal/ctrf/ctrf-cli/src/__tests__/run-insights.test.ts",
+        "retries": 0,
+        "flaky": false,
+        "suite": "run-insights.test.ts > run-insights utility functions > formatAsPercentage"
+      },
+      {
+        "name": "run-insights utility functions formatAsPercentage should format ratio as percentage with custom decimals",
+        "duration": 0,
+        "status": "passed",
+        "rawStatus": "passed",
+        "type": "unit",
+        "filePath": "/Users/matthew/projects/personal/ctrf/ctrf-cli/src/__tests__/run-insights.test.ts",
+        "retries": 0,
+        "flaky": false,
+        "suite": "run-insights.test.ts > run-insights utility functions > formatAsPercentage"
+      },
+      {
+        "name": "run-insights utility functions formatAsPercentage should handle edge cases",
+        "duration": 0,
+        "status": "passed",
+        "rawStatus": "passed",
+        "type": "unit",
+        "filePath": "/Users/matthew/projects/personal/ctrf/ctrf-cli/src/__tests__/run-insights.test.ts",
+        "retries": 0,
+        "flaky": false,
+        "suite": "run-insights.test.ts > run-insights utility functions > formatAsPercentage"
+      },
+      {
+        "name": "run-insights utility functions formatInsightsMetricAsPercentage should format all metric values as percentages",
+        "duration": 1,
+        "status": "passed",
+        "rawStatus": "passed",
+        "type": "unit",
+        "filePath": "/Users/matthew/projects/personal/ctrf/ctrf-cli/src/__tests__/run-insights.test.ts",
+        "retries": 0,
+        "flaky": false,
+        "suite": "run-insights.test.ts > run-insights utility functions > formatInsightsMetricAsPercentage"
+      },
+      {
+        "name": "run-insights utility functions formatInsightsMetricAsPercentage should handle negative change values",
+        "duration": 0,
+        "status": "passed",
+        "rawStatus": "passed",
+        "type": "unit",
+        "filePath": "/Users/matthew/projects/personal/ctrf/ctrf-cli/src/__tests__/run-insights.test.ts",
+        "retries": 0,
+        "flaky": false,
+        "suite": "run-insights.test.ts > run-insights utility functions > formatInsightsMetricAsPercentage"
+      },
+      {
+        "name": "run-insights utility functions formatInsightsMetricAsPercentage should handle zero change values",
+        "duration": 0,
+        "status": "passed",
+        "rawStatus": "passed",
+        "type": "unit",
+        "filePath": "/Users/matthew/projects/personal/ctrf/ctrf-cli/src/__tests__/run-insights.test.ts",
+        "retries": 0,
+        "flaky": false,
+        "suite": "run-insights.test.ts > run-insights utility functions > formatInsightsMetricAsPercentage"
+      },
+      {
+        "name": "run-insights calculation functions calculateInsightFlakyRateCurrent should calculate flaky rate correctly with flaky tests",
+        "duration": 1,
+        "status": "passed",
+        "rawStatus": "passed",
+        "type": "unit",
+        "filePath": "/Users/matthew/projects/personal/ctrf/ctrf-cli/src/__tests__/run-insights.test.ts",
+        "retries": 0,
+        "flaky": false,
+        "suite": "run-insights.test.ts > run-insights calculation functions > calculateInsightFlakyRateCurrent"
+      },
+      {
+        "name": "run-insights calculation functions calculateInsightFlakyRateCurrent should return 0 for no flaky tests",
+        "duration": 0,
+        "status": "passed",
+        "rawStatus": "passed",
+        "type": "unit",
+        "filePath": "/Users/matthew/projects/personal/ctrf/ctrf-cli/src/__tests__/run-insights.test.ts",
+        "retries": 0,
+        "flaky": false,
+        "suite": "run-insights.test.ts > run-insights calculation functions > calculateInsightFlakyRateCurrent"
+      },
+      {
+        "name": "run-insights calculation functions calculateInsightFlakyRateCurrent should handle empty reports",
+        "duration": 0,
+        "status": "passed",
+        "rawStatus": "passed",
+        "type": "unit",
+        "filePath": "/Users/matthew/projects/personal/ctrf/ctrf-cli/src/__tests__/run-insights.test.ts",
+        "retries": 0,
+        "flaky": false,
+        "suite": "run-insights.test.ts > run-insights calculation functions > calculateInsightFlakyRateCurrent"
+      },
+      {
+        "name": "run-insights calculation functions calculateFailRateInsight should calculate fail rate correctly",
+        "duration": 0,
+        "status": "passed",
+        "rawStatus": "passed",
+        "type": "unit",
+        "filePath": "/Users/matthew/projects/personal/ctrf/ctrf-cli/src/__tests__/run-insights.test.ts",
+        "retries": 0,
+        "flaky": false,
+        "suite": "run-insights.test.ts > run-insights calculation functions > calculateFailRateInsight"
+      },
+      {
+        "name": "run-insights calculation functions calculateFailRateInsight should return 0 for no failed tests",
+        "duration": 1,
+        "status": "passed",
+        "rawStatus": "passed",
+        "type": "unit",
+        "filePath": "/Users/matthew/projects/personal/ctrf/ctrf-cli/src/__tests__/run-insights.test.ts",
+        "retries": 0,
+        "flaky": false,
+        "suite": "run-insights.test.ts > run-insights calculation functions > calculateFailRateInsight"
+      },
+      {
+        "name": "run-insights calculation functions calculateSkippedRateInsight should calculate skipped rate correctly",
+        "duration": 0,
+        "status": "passed",
+        "rawStatus": "passed",
+        "type": "unit",
+        "filePath": "/Users/matthew/projects/personal/ctrf/ctrf-cli/src/__tests__/run-insights.test.ts",
+        "retries": 0,
+        "flaky": false,
+        "suite": "run-insights.test.ts > run-insights calculation functions > calculateSkippedRateInsight"
+      },
+      {
+        "name": "run-insights calculation functions calculateAverageTestDurationInsight should calculate average test duration correctly",
+        "duration": 0,
+        "status": "passed",
+        "rawStatus": "passed",
+        "type": "unit",
+        "filePath": "/Users/matthew/projects/personal/ctrf/ctrf-cli/src/__tests__/run-insights.test.ts",
+        "retries": 0,
+        "flaky": false,
+        "suite": "run-insights.test.ts > run-insights calculation functions > calculateAverageTestDurationInsight"
+      },
+      {
+        "name": "run-insights calculation functions calculateAverageTestDurationInsight should handle tests with no duration",
+        "duration": 0,
+        "status": "passed",
+        "rawStatus": "passed",
+        "type": "unit",
+        "filePath": "/Users/matthew/projects/personal/ctrf/ctrf-cli/src/__tests__/run-insights.test.ts",
+        "retries": 0,
+        "flaky": false,
+        "suite": "run-insights.test.ts > run-insights calculation functions > calculateAverageTestDurationInsight"
+      },
+      {
+        "name": "run-insights advanced functions calculateRunInsights should calculate insights for multiple reports",
+        "duration": 1,
+        "status": "passed",
+        "rawStatus": "passed",
+        "type": "unit",
+        "filePath": "/Users/matthew/projects/personal/ctrf/ctrf-cli/src/__tests__/run-insights.test.ts",
+        "retries": 0,
+        "flaky": false,
+        "suite": "run-insights.test.ts > run-insights advanced functions > calculateRunInsights"
+      },
+      {
+        "name": "run-insights advanced functions calculateRunInsights should handle empty reports array",
+        "duration": 0,
+        "status": "passed",
+        "rawStatus": "passed",
+        "type": "unit",
+        "filePath": "/Users/matthew/projects/personal/ctrf/ctrf-cli/src/__tests__/run-insights.test.ts",
+        "retries": 0,
+        "flaky": false,
+        "suite": "run-insights.test.ts > run-insights advanced functions > calculateRunInsights"
+      },
+      {
+        "name": "run-insights advanced functions addTestInsightsToCurrentReport should add insights to each test in the current report",
+        "duration": 1,
+        "status": "passed",
+        "rawStatus": "passed",
+        "type": "unit",
+        "filePath": "/Users/matthew/projects/personal/ctrf/ctrf-cli/src/__tests__/run-insights.test.ts",
+        "retries": 0,
+        "flaky": false,
+        "suite": "run-insights.test.ts > run-insights advanced functions > addTestInsightsToCurrentReport"
+      },
+      {
+        "name": "run-insights advanced functions addTestInsightsToCurrentReport should not mutate the original report",
+        "duration": 0,
+        "status": "passed",
+        "rawStatus": "passed",
+        "type": "unit",
+        "filePath": "/Users/matthew/projects/personal/ctrf/ctrf-cli/src/__tests__/run-insights.test.ts",
+        "retries": 0,
+        "flaky": false,
+        "suite": "run-insights.test.ts > run-insights advanced functions > addTestInsightsToCurrentReport"
+      },
+      {
+        "name": "run-insights advanced functions calculateReportInsightsBaseline should calculate baseline insights correctly",
+        "duration": 0,
+        "status": "passed",
+        "rawStatus": "passed",
+        "type": "unit",
+        "filePath": "/Users/matthew/projects/personal/ctrf/ctrf-cli/src/__tests__/run-insights.test.ts",
+        "retries": 0,
+        "flaky": false,
+        "suite": "run-insights.test.ts > run-insights advanced functions > calculateReportInsightsBaseline"
+      },
+      {
+        "name": "run-insights advanced functions getTestsRemovedSinceBaseline should identify tests that were removed",
+        "duration": 1,
+        "status": "passed",
+        "rawStatus": "passed",
+        "type": "unit",
+        "filePath": "/Users/matthew/projects/personal/ctrf/ctrf-cli/src/__tests__/run-insights.test.ts",
+        "retries": 0,
+        "flaky": false,
+        "suite": "run-insights.test.ts > run-insights advanced functions > getTestsRemovedSinceBaseline"
+      },
+      {
+        "name": "run-insights advanced functions getTestsRemovedSinceBaseline should return empty array when no tests removed",
+        "duration": 0,
+        "status": "passed",
+        "rawStatus": "passed",
+        "type": "unit",
+        "filePath": "/Users/matthew/projects/personal/ctrf/ctrf-cli/src/__tests__/run-insights.test.ts",
+        "retries": 0,
+        "flaky": false,
+        "suite": "run-insights.test.ts > run-insights advanced functions > getTestsRemovedSinceBaseline"
+      },
+      {
+        "name": "run-insights advanced functions getTestsAddedSinceBaseline should identify tests that were added",
+        "duration": 0,
+        "status": "passed",
+        "rawStatus": "passed",
+        "type": "unit",
+        "filePath": "/Users/matthew/projects/personal/ctrf/ctrf-cli/src/__tests__/run-insights.test.ts",
+        "retries": 0,
+        "flaky": false,
+        "suite": "run-insights.test.ts > run-insights advanced functions > getTestsAddedSinceBaseline"
+      },
+      {
+        "name": "run-insights advanced functions getTestsAddedSinceBaseline should return empty array when no tests added",
+        "duration": 0,
+        "status": "passed",
+        "rawStatus": "passed",
+        "type": "unit",
+        "filePath": "/Users/matthew/projects/personal/ctrf/ctrf-cli/src/__tests__/run-insights.test.ts",
+        "retries": 0,
+        "flaky": false,
+        "suite": "run-insights.test.ts > run-insights advanced functions > getTestsAddedSinceBaseline"
+      },
+      {
+        "name": "run-insights advanced functions setTestsRemovedToInsights should add removed tests to insights extra data",
+        "duration": 1,
+        "status": "passed",
+        "rawStatus": "passed",
+        "type": "unit",
+        "filePath": "/Users/matthew/projects/personal/ctrf/ctrf-cli/src/__tests__/run-insights.test.ts",
+        "retries": 0,
+        "flaky": false,
+        "suite": "run-insights.test.ts > run-insights advanced functions > setTestsRemovedToInsights"
+      },
+      {
+        "name": "run-insights advanced functions setTestsAddedToInsights should add added tests to insights extra data",
+        "duration": 0,
+        "status": "passed",
+        "rawStatus": "passed",
+        "type": "unit",
+        "filePath": "/Users/matthew/projects/personal/ctrf/ctrf-cli/src/__tests__/run-insights.test.ts",
+        "retries": 0,
+        "flaky": false,
+        "suite": "run-insights.test.ts > run-insights advanced functions > setTestsAddedToInsights"
+      }
+    ],
+    "environment": {
+      "appName": "CTRF CLI"
+    }
+  }
+}

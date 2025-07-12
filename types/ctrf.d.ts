@@ -1,5 +1,6 @@
 export interface CtrfReport {
   results: Results
+  insights?: Insights
 }
 
 export interface Results {
@@ -46,6 +47,7 @@ export interface CtrfTest {
   screenshot?: string
   parameters?: Record<string, any>
   steps?: Step[]
+  insights?: TestInsights
   extra?: Record<string, any>
 }
 
@@ -75,6 +77,32 @@ export interface Tool {
 export interface Step {
   name: string
   status: CtrfTestState
+}
+
+export interface Insights {
+  flakyRate: InsightsMetric
+  failRate: InsightsMetric
+  skippedRate: InsightsMetric
+  averageTestDuration: InsightsMetric
+  averageRunDuration: InsightsMetric
+  reportsAnalyzed: number
+  extra?: Record<string, unknown>
+}
+
+export interface TestInsights {
+  flakyRate: InsightsMetric
+  failRate: InsightsMetric
+  skippedRate: InsightsMetric
+  averageTestDuration: InsightsMetric
+  p95Duration: InsightsMetric
+  appearsInRuns: number
+  extra?: Record<string, unknown>
+}
+
+export interface InsightsMetric {
+  current: number
+  previous: number
+  change: number
 }
 
 export type CtrfTestState =

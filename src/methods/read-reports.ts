@@ -1,6 +1,6 @@
 import fs from 'fs';
 import path from 'path';
-import { CtrfReport } from '../../types/ctrf';
+import { CtrfReport } from '../../types/ctrf.js';
 import { glob } from 'glob';
 
 /**

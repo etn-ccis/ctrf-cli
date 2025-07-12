@@ -1,4 +1,4 @@
-import { CtrfReport, Summary } from "../../types/ctrf";
+import { CtrfReport, Summary } from "../../types/ctrf.js";
 
 /**
  * Merges multiple CTRF reports into a single report.
